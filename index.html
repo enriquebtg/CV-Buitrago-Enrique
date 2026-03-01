@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leonardo Enrique Buitrago Morales — Historia Personal | Ingeniería en Sistemas</title>
+  <meta name="description"
+    content="Conoce la historia personal de Leonardo Enrique Buitrago Morales, Técnico Informático y estudiante de Ingeniería en Sistemas, desde Bolivia hasta Santa Fe, Argentina.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Leonardo Enrique Buitrago Morales — Historia Personal">
+  <meta property="og:description"
+    content="Técnico Informático y estudiante de Ingeniería en Sistemas. Descubre mi historia desde Bolivia hasta Argentina.">
+  <meta property="og:image" content="proyecto/foto-de-perfil.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/base.css">
+  <link rel="stylesheet" href="src/styles/components.css">
+  <link rel="stylesheet" href="src/styles/sections.css">
+  <link rel="stylesheet" href="src/styles/responsive.css">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+       ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#inicio" class="navbar__logo">L<span>.</span>Buitrago</a>
+      <div class="navbar__links">
+        <a href="#inicio" class="navbar__link navbar__link--active">Inicio</a>
+        <a href="#historia" class="navbar__link">Historia</a>
+        <a href="#ingles" class="navbar__link">Inglés</a>
+        <a href="#experiencia" class="navbar__link">Experiencia</a>
+        <a href="#ingenieria" class="navbar__link">Ingeniería</a>
+        <a href="#contacto" class="navbar__link">Contacto</a>
+      </div>
+      <button class="navbar__toggle" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <div class="hero__photo-wrapper reveal">
+        <img src="proyecto/foto-de-perfil.jpg" alt="Foto de perfil de Leonardo Enrique Buitrago Morales"
+          class="hero__photo" width="180" height="180">
+      </div>
+      <h1 class="hero__name reveal">Leonardo Enrique Buitrago Morales</h1>
+      <p class="hero__subtitle reveal">Técnico Informático <span>|</span> Estudiante de Ingeniería en Sistemas</p>
+      <blockquote class="hero__quote reveal">
+        "No importa desde dónde se empieza, sino cuánto se está dispuesto a avanzar."
+      </blockquote>
+      <div class="hero__ctas reveal">
+        <a href="#historia" class="btn btn--primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 8v4l3 3" />
+            <circle cx="12" cy="12" r="10" />
+          </svg>
+          Historia Académica
+        </a>
+        <a href="#ingles" class="btn btn--outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path
+              d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          Nivel de Inglés
+        </a>
+        <a href="#experiencia" class="btn btn--outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+          </svg>
+          Experiencia
+        </a>
+        <a href="#ingenieria" class="btn btn--outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
+          ¿Por qué Ingeniería?
+        </a>
+        <a href="#contacto" class="btn btn--outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          Contacto
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       HISTORIA ACADÉMICA — HORIZONTAL CARDS
+       ═══════════════════════════════════════════ -->
+  <section class="historia section" id="historia">
+    <div class="container container--wide">
+      <h2 class="section__title reveal">Historia Académica</h2>
+
+      <div class="place-cards reveal">
+
+        <!-- Card 1: La Quiaca & Villazón — Bolivia -->
+        <button class="place-card place-card--andean" data-modal="modal-bolivia" type="button">
+          <div class="place-card__img-wrap">
+            <img src="proyecto/Villazón-Jardín.jpg" alt="La Quiaca y Villazón, Bolivia" loading="lazy"
+              class="place-card__img">
+            <div class="place-card__overlay"></div>
+            <span class="place-card__badge">🏔️</span>
+          </div>
+          <div class="place-card__body">
+            <h3 class="place-card__title">La Quiaca & Villazón</h3>
+            <p class="place-card__desc">Nacimiento en la frontera e inicio de la educación en Bolivia.</p>
+          </div>
+        </button>
+
+        <!-- Card 2: Puerto Iguazú — Selva -->
+        <button class="place-card place-card--jungle" data-modal="modal-iguazu" type="button">
+          <div class="place-card__img-wrap">
+            <img src="proyecto/Misiones-foto.jpg" alt="Puerto Iguazú, Misiones" loading="lazy" class="place-card__img">
+            <div class="place-card__overlay"></div>
+            <span class="place-card__badge">🌿</span>
+          </div>
+          <div class="place-card__body">
+            <h3 class="place-card__title">Puerto Iguazú</h3>
+            <p class="place-card__desc">Adaptación a Argentina entre cataratas y selva misionera.</p>
+          </div>
+        </button>
+
+        <!-- Card 3: Jesús María — Gaucha -->
+        <button class="place-card place-card--gaucho" data-modal="modal-cordoba" type="button">
+          <div class="place-card__img-wrap">
+            <img src="proyecto/Córdoba-foto.jpg" alt="Jesús María, Córdoba" loading="lazy" class="place-card__img">
+            <div class="place-card__overlay"></div>
+            <span class="place-card__badge">🎸</span>
+          </div>
+          <div class="place-card__body">
+            <h3 class="place-card__title">Jesús María, Córdoba</h3>
+            <p class="place-card__desc">Doma, folklore y portación de bandera provincial.</p>
+          </div>
+        </button>
+
+        <!-- Card 4: San Justo — Pueblo -->
+        <button class="place-card place-card--pueblo" data-modal="modal-sanjusto" type="button">
+          <div class="place-card__img-wrap">
+            <img src="proyecto/Santafe-foto.jpg" alt="San Justo, Santa Fe" loading="lazy" class="place-card__img">
+            <div class="place-card__overlay"></div>
+            <span class="place-card__badge">🌳</span>
+          </div>
+          <div class="place-card__body">
+            <h3 class="place-card__title">San Justo, Santa Fe</h3>
+            <p class="place-card__desc">7mo grado en un pueblo tranquilo de calles arboladas.</p>
+          </div>
+        </button>
+
+        <!-- Card 5: Secundaria Técnica — Tech -->
+        <button class="place-card place-card--tech" data-modal="modal-secundaria" type="button">
+          <div class="place-card__img-wrap">
+            <img src="proyecto/Santafe-secundaria.jpg" alt="Secundaria Técnica, Santa Fe" loading="lazy"
+              class="place-card__img">
+            <div class="place-card__overlay"></div>
+            <span class="place-card__badge">💻</span>
+          </div>
+          <div class="place-card__body">
+            <h3 class="place-card__title">Secundaria Técnica</h3>
+            <p class="place-card__desc">Pandemia, recuperación y egreso como Técnico Informático.</p>
+          </div>
+        </button>
+
+      </div><!-- /place-cards -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FULLSCREEN MODALS — One per place
+       ═══════════════════════════════════════════ -->
+
+  <!-- Modal: Bolivia (La Quiaca + Villazón) -->
+  <div class="modal modal--andean" id="modal-bolivia" role="dialog" aria-modal="true" aria-label="La Quiaca y Villazón"
+    style="background-image: url(imagen-fondo1/fondo1.png)">
+    <button class="modal__close" aria-label="Cerrar">&times;</button>
+    <div class="modal__content">
+      <div class="modal__text">
+        <span class="modal__badge">🏔️ Nacimiento · Nivel Inicial · Primaria</span>
+        <h2 class="modal__title">La Quiaca & Villazón</h2>
+        <p class="modal__location">Argentina / Bolivia · 2006 – Nivel Inicial y Primaria</p>
+        <div class="modal__narrative">
+          <p>Nací el 28 de diciembre de 2006 en La Quiaca, una pequeña ciudad fronteriza ubicada en la Provincia de
+            Jujuy, Argentina, en el extremo norte del país, justo en la frontera con Bolivia.</p>
+          <p>La Quiaca es conocida por su clima frío y su cercanía a la cultura andina boliviana. Es el punto más al
+            norte de Argentina, donde convergen tradiciones de ambos países. Aquí comenzó mi historia, en una tierra que
+            une dos naciones.</p>
+          <p>Mis primeros años de educación los cursé en Villazón, Bolivia. Asistí al Jardín de Infantes "20 de Mayo",
+            aunque con baja asistencia por los constantes viajes de mi familia.</p>
+          <p>En la primaria, asistí a la Escuela Bolivia, donde conviví con mis abuelos maternos. Fue una época de
+            adaptación entre dos países y culturas fronterizas. Tuve buen rendimiento hasta tercer grado, cuando mi
+            familia decidió mudarse a Argentina.</p>
+          <p>Villazón me enseñó la riqueza de la cultura boliviana, la cercanía con mis raíces familiares y la
+            importancia de adaptarme a distintos entornos desde muy pequeño.</p>
+        </div>
+      </div>
+      <div class="modal__collage">
+        <div class="polaroid" style="--rot:-4deg; --x:5%; --y:2%"><img src="proyecto/Villazón-Jardín.jpg"
+            alt="Leonardo en el Jardín 20 de Mayo, Villazón" loading="lazy"><span>Jardín "20 de Mayo"</span></div>
+        <div class="polaroid" style="--rot:3deg; --x:55%; --y:8%"><img src="proyecto/Villazón-Jardín1.jpg"
+            alt="Recuerdos del jardín de infantes en Villazón" loading="lazy"><span>Recuerdos del jardín</span></div>
+        <div class="polaroid" style="--rot:-2deg; --x:25%; --y:55%"><img src="proyecto/Villazón-Jardín2.jpg"
+            alt="Actividades en el jardín de Villazón" loading="lazy"><span>Villazón, Bolivia</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Puerto Iguazú -->
+  <div class="modal modal--jungle" id="modal-iguazu" role="dialog" aria-modal="true" aria-label="Puerto Iguazú"
+    style="background-image: url(imagen-fondo1/fondo2.png)">
+    <button class="modal__close" aria-label="Cerrar">&times;</button>
+    <div class="modal__content">
+      <div class="modal__text">
+        <span class="modal__badge">🌿 Primaria</span>
+        <h2 class="modal__title">Puerto Iguazú, Misiones</h2>
+        <p class="modal__location">Argentina · Escuela N°412 Dr. Ezequiel Bustillos</p>
+        <div class="modal__narrative">
+          <p>Cuando mi padrastro consiguió trabajo como gendarme, empezó una etapa de mudanzas y cambios constantes. Mi
+            primera escuela en Argentina fue la “Dr. Ezequiel Bustillos” N° 412, en Puerto Iguazú, Misiones, ciudad
+            reconocida por las Cataratas del Iguazú, por su selva y por su ubicación en la triple frontera con Brasil y
+            Paraguay.</p>
+          <p>Llegué a cuarto grado sin conocer prácticamente nada de la historia ni de la cultura argentina. Todo lo que
+            sabía estaba ligado a Bolivia, y el cambio fue fuerte: nuevos próceres, nuevos símbolos, nuevos himnos.
+            Empecé desde cero. No entendía muchas referencias básicas y tuve que adaptarme rápidamente. Con esfuerzo
+            logré recuperarme y terminé el año como el mejor alumno, recibiendo un certificado honorífico.</p>
+        </div>
+      </div>
+      <div class="modal__collage">
+        <div class="polaroid" style="--rot:2deg; --x:3%; --y:0%"><img src="proyecto/Misiones-primaria.jpg"
+            alt="Escuela en Puerto Iguazú" loading="lazy"><span>Escuela N°412</span></div>
+        <div class="polaroid" style="--rot:-3deg; --x:50%; --y:5%"><img src="proyecto/Misiones-primaria1.jpg"
+            alt="Recuerdos escolares en Misiones" loading="lazy"><span>Primaria en Misiones</span></div>
+        <div class="polaroid" style="--rot:4deg; --x:8%; --y:52%"><img src="proyecto/Misiones-primaria2.jpg"
+            alt="Actividades en Misiones" loading="lazy"><span>Actividades escolares</span></div>
+        <div class="polaroid" style="--rot:-5deg; --x:48%; --y:55%"><img src="proyecto/Misiones-primaria3.jpg"
+            alt="Compañeros en Misiones" loading="lazy"><span>Compañeros</span></div>
+        <div class="polaroid" style="--rot:1deg; --x:28%; --y:30%"><img src="proyecto/Misiones-foto.jpg"
+            alt="Puerto Iguazú" loading="lazy"><span>Puerto Iguazú</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Jesús María, Córdoba -->
+  <div class="modal modal--gaucho" id="modal-cordoba" role="dialog" aria-modal="true" aria-label="Jesús María, Córdoba"
+    style="background-image: url(imagen-fondo1/fondo3.png)">
+    <button class="modal__close" aria-label="Cerrar">&times;</button>
+    <div class="modal__content">
+      <div class="modal__text">
+        <span class="modal__badge">🎸 5to y 6to Grado</span>
+        <h2 class="modal__title">Jesús María, Córdoba</h2>
+        <p class="modal__location">Argentina · Escuela Los Inmigrantes</p>
+        <div class="modal__narrative">
+          <p>Más adelante nos mudamos a Jesús María, Córdoba, ciudad conocida a nivel nacional por el Festival de Doma y
+            Folklore y por su tradición gastronómica, especialmente los fiambres regionales.</p>
+          <p>Allí cursé quinto y sexto grado en la escuela semicatólica “Los Inmigrantes”. Nuevamente llegué teniendo
+            que adaptarme a un entorno distinto, pero terminé siendo uno de los mejores alumnos, llegando a portar la
+            bandera provincial, y así me egresé de primaria por primera vez.</p>
+        </div>
+      </div>
+      <div class="modal__collage">
+        <div class="polaroid" style="--rot:-3deg; --x:5%; --y:0%"><img src="proyecto/Córdoba-primaria.jpg"
+            alt="Escuela Los Inmigrantes" loading="lazy"><span>Escuela Los Inmigrantes</span></div>
+        <div class="polaroid" style="--rot:4deg; --x:52%; --y:3%"><img src="proyecto/Córdoba-primaria1.jpg"
+            alt="Recuerdos de Córdoba" loading="lazy"><span>Recuerdos de Córdoba</span></div>
+        <div class="polaroid" style="--rot:-2deg; --x:10%; --y:50%"><img src="proyecto/Córdoba-primaria2.jpg"
+            alt="Actividades en Jesús María" loading="lazy"><span>Actividades escolares</span></div>
+        <div class="polaroid" style="--rot:3deg; --x:45%; --y:55%"><img src="proyecto/Córdoba-primaria3.jpg"
+            alt="Compañeros en Córdoba" loading="lazy"><span>Compañeros</span></div>
+        <div class="polaroid" style="--rot:-1deg; --x:30%; --y:28%"><img src="proyecto/Córdoba-foto.jpg"
+            alt="Jesús María" loading="lazy"><span>Jesús María</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: San Justo -->
+  <div class="modal modal--pueblo" id="modal-sanjusto" role="dialog" aria-modal="true" aria-label="San Justo, Santa Fe"
+    style="background-image: url(imagen-fondo1/fondo4.png)">
+    <button class="modal__close" aria-label="Cerrar">&times;</button>
+    <div class="modal__content">
+      <div class="modal__text">
+        <span class="modal__badge">🌳 7mo Grado</span>
+        <h2 class="modal__title">San Justo, Santa Fe</h2>
+        <p class="modal__location">Argentina · Escuela N°6415 Francisco Narciso de Laprida</p>
+        <div class="modal__narrative">
+          <p>Luego nos mudamos a San Justo, Santa Fe, localidad reconocida por su producción agroindustrial y por haber
+            sido escenario de uno de los tornados más fuertes registrados en Sudamérica.</p>
+          <p>Allí cursé séptimo grado en la “Francisco Narciso de Laprida” N° 6415. En esa provincia es obligatorio
+            cursar séptimo para ingresar a la secundaria, lo que me desmotivó bastante y dejé de estudiar.</p>
+        </div>
+      </div>
+      <div class="modal__collage">
+        <div class="polaroid" style="--rot:2deg; --x:25%; --y:15%"><img src="proyecto/Santafe-foto.jpg"
+            alt="San Justo, Santa Fe" loading="lazy"><span>San Justo, Santa Fe</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Secundaria Técnica -->
+  <div class="modal modal--tech" id="modal-secundaria" role="dialog" aria-modal="true" aria-label="Secundaria Técnica"
+    style="background-image: url(imagen-fondo1/fondo5.png)">
+    <button class="modal__close" aria-label="Cerrar">&times;</button>
+    <div class="modal__content">
+      <div class="modal__text">
+        <span class="modal__badge">💻 Secundaria Técnica</span>
+        <h2 class="modal__title">Secundaria Técnica</h2>
+        <p class="modal__location">Argentina · E.E.T.P. N°277 Fray Francisco Castañeda</p>
+        <div class="modal__narrative">
+          <p>La secundaria la cursé en la E.E.T.P. “Fray Francisco Castañeda” N° 277. Empecé primer año en plena
+            pandemia, aislado y con las notas más bajas que había tenido hasta entonces. Una vez más estaba empezando
+            desde abajo, ya que la modalidad virtual no servía del todo.</p>
+          <p>Cuando volvimos a la presencialidad me costó adaptarme, sobre todo porque se trataba de una escuela técnica
+            con materias específicas y yo, desde séptimo grado, no tenía hábitos de estudio sólidos. Pero con el tiempo
+            aprendí a organizarme, a equilibrar mi vida social y académica, y mis notas comenzaron a mejorar nuevamente.
+          </p>
+          <p>En tercer año elegí la tecnicatura en Informática sin saber casi nada del área, pero con dedicación logré
+            adaptarme, aprender y especializarme. Esa escuela fue clave en mi crecimiento personal y académico, porque
+            me enseñó que no importa desde dónde se empieza, sino cuánto se está dispuesto a avanzar.</p>
+          <p>Terminé el año siendo Técnico Informático Profesional y Personal.</p>
+          <p>Santa Fe fue el lugar donde más tiempo me quedé, donde crecí física y emocionalmente y donde atravesé la
+            adolescencia. Por eso, si me preguntan de dónde soy, con orgullo digo: de Santa Fe.</p>
+        </div>
+      </div>
+      <div class="modal__collage">
+        <div class="polaroid" style="--rot:-3deg; --x:5%; --y:5%"><img src="proyecto/Santafe-secundaria.jpg"
+            alt="Secundaria técnica E.E.T.P. N°277" loading="lazy"><span>E.E.T.P. N°277</span></div>
+        <div class="polaroid" style="--rot:4deg; --x:50%; --y:0%"><img src="proyecto/Santafe-secundaria1.jpg"
+            alt="Actividades en la secundaria" loading="lazy"><span>Secundaria</span></div>
+        <div class="polaroid" style="--rot:-2deg; --x:25%; --y:52%"><img src="proyecto/Santafe-secundaria2.jpg"
+            alt="Egreso como Técnico Informático" loading="lazy"><span>Técnico Informático</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       NIVEL DE INGLÉS
+       ═══════════════════════════════════════════ -->
+  <section class="english section" id="ingles">
+    <!-- USA Decorative elements -->
+    <div class="english__flag" aria-hidden="true">
+      <svg viewBox="0 0 60 32" class="english__flag-svg">
+        <rect width="60" height="32" fill="#BF0A30" />
+        <rect y="2.46" width="60" height="2.46" fill="#FFF" />
+        <rect y="7.38" width="60" height="2.46" fill="#FFF" />
+        <rect y="12.31" width="60" height="2.46" fill="#FFF" />
+        <rect y="17.23" width="60" height="2.46" fill="#FFF" />
+        <rect y="22.15" width="60" height="2.46" fill="#FFF" />
+        <rect y="27.08" width="60" height="2.46" fill="#FFF" />
+        <rect width="24" height="17.23" fill="#002868" />
+        <g fill="#FFF" font-size="2" text-anchor="middle">
+          <circle cx="4" cy="2" r="0.8" />
+          <circle cx="8" cy="2" r="0.8" />
+          <circle cx="12" cy="2" r="0.8" />
+          <circle cx="16" cy="2" r="0.8" />
+          <circle cx="20" cy="2" r="0.8" />
+          <circle cx="6" cy="4.2" r="0.8" />
+          <circle cx="10" cy="4.2" r="0.8" />
+          <circle cx="14" cy="4.2" r="0.8" />
+          <circle cx="18" cy="4.2" r="0.8" />
+          <circle cx="4" cy="6.4" r="0.8" />
+          <circle cx="8" cy="6.4" r="0.8" />
+          <circle cx="12" cy="6.4" r="0.8" />
+          <circle cx="16" cy="6.4" r="0.8" />
+          <circle cx="20" cy="6.4" r="0.8" />
+          <circle cx="6" cy="8.6" r="0.8" />
+          <circle cx="10" cy="8.6" r="0.8" />
+          <circle cx="14" cy="8.6" r="0.8" />
+          <circle cx="18" cy="8.6" r="0.8" />
+          <circle cx="4" cy="10.8" r="0.8" />
+          <circle cx="8" cy="10.8" r="0.8" />
+          <circle cx="12" cy="10.8" r="0.8" />
+          <circle cx="16" cy="10.8" r="0.8" />
+          <circle cx="20" cy="10.8" r="0.8" />
+          <circle cx="6" cy="13" r="0.8" />
+          <circle cx="10" cy="13" r="0.8" />
+          <circle cx="14" cy="13" r="0.8" />
+          <circle cx="18" cy="13" r="0.8" />
+          <circle cx="4" cy="15.2" r="0.8" />
+          <circle cx="8" cy="15.2" r="0.8" />
+          <circle cx="12" cy="15.2" r="0.8" />
+          <circle cx="16" cy="15.2" r="0.8" />
+          <circle cx="20" cy="15.2" r="0.8" />
+        </g>
+      </svg>
+    </div>
+    <div class="english__liberty" aria-hidden="true">
+      <svg viewBox="0 0 120 300" class="english__liberty-svg">
+        <path
+          d="M60 10 L55 30 L45 28 L40 15 L35 28 L50 35 L48 50 L42 55 L38 80 L35 110 L30 115 L25 130 L20 180 L25 185 L30 182 L35 190 L40 200 L38 230 L35 260 L30 290 L50 295 L55 265 L58 230 L60 200 L62 230 L65 265 L70 295 L90 290 L85 260 L82 230 L80 200 L85 190 L90 182 L95 185 L100 180 L95 130 L90 115 L85 110 L82 80 L78 55 L72 50 L70 35 L85 28 L80 15 L75 28 L65 30 Z"
+          fill="rgba(0,40,104,0.06)" />
+        <circle cx="60" cy="22" r="8" fill="rgba(0,40,104,0.04)" />
+        <path d="M52 12 L48 2 M55 11 L54 0 M58 10 L58 0 M62 10 L62 0 M65 11 L66 0 M68 12 L72 2"
+          stroke="rgba(0,40,104,0.05)" stroke-width="1.5" fill="none" />
+      </svg>
+    </div>
+    <div class="container">
+      <h2 class="section__title reveal" style="margin-bottom:0.5rem">Nivel de Inglés</h2>
+
+
+      <div class="english__grid">
+        <div class="english__meter reveal-left">
+          <div class="progress-ring">
+            <svg class="progress-ring__svg" width="200" height="200" viewBox="0 0 200 200">
+              <circle class="progress-ring__bg" cx="100" cy="100" r="85" />
+              <circle class="progress-ring__fill" cx="100" cy="100" r="85" stroke="url(#englishGradient)"
+                stroke-dasharray="534" stroke-dashoffset="534" data-target-offset="214" />
+              <defs>
+                <linearGradient id="englishGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#002868" />
+                  <stop offset="100%" stop-color="#BF0A30" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="progress-ring__text">
+              <span class="progress-ring__value">A2-B1</span>
+              <span class="progress-ring__label">Intermedio</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="english__info reveal-right">
+          <h3>Inglés Técnico</h3>
+          <p class="english__classification"
+            style="font-size:var(--text-lg); color:var(--usa-blue); font-weight:var(--font-weight-semibold); margin-bottom:var(--space-md);">
+            Nivel A2 – B1 (Intermedio básico)
+          </p>
+          <p>Mi formación en inglés se desarrolló en el contexto de la escuela técnica, con enfoque en comprensión de
+            textos técnicos, vocabulario de programación y tecnología. Puedo leer documentación técnica, entender
+            tutoriales y comunicarme en contextos profesionales básicos.</p>
+
+          <div class="english__skills">
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__name">Lectura</span>
+                <span class="skill-bar__value">70%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-width="70%"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__name">Escritura</span>
+                <span class="skill-bar__value">55%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-width="55%"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__name">Comprensión Oral</span>
+                <span class="skill-bar__value">60%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-width="60%"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__name">Expresión Oral</span>
+                <span class="skill-bar__value">45%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-width="45%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       EXPERIENCIA LABORAL
+       ═══════════════════════════════════════════ -->
+  <section class="experiencia section" id="experiencia">
+    <div class="container">
+      <h2 class="section__title reveal">Experiencia Laboral</h2>
+
+      <div class="experiencia__cards">
+        <!-- Polo Universitario -->
+        <div class="exp-card reveal-left">
+          <div class="exp-card__icon">🎓</div>
+          <h3 class="exp-card__title">Polo Universitario</h3>
+          <p class="exp-card__duration">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 6v6l4 2" />
+            </svg>
+            Duración: 2 meses
+          </p>
+          <p class="exp-card__desc">Orientación a estudiantes e intermediación para el ingreso a universidades. Apoyo en
+            la gestión de información académica y acompañamiento personalizado a futuros universitarios.</p>
+        </div>
+
+        <!-- Foro de Producción -->
+        <div class="exp-card reveal-right">
+          <div class="exp-card__icon">🏢</div>
+          <h3 class="exp-card__title">Foro de Producción</h3>
+          <p class="exp-card__duration">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 6v6l4 2" />
+            </svg>
+            Duración: 2 meses
+          </p>
+          <p class="exp-card__desc">Desarrollo local educativo e industrial. Participación activa en proyectos que
+            vinculan la educación con la producción regional, fomentando el crecimiento de la comunidad.</p>
+        </div>
+      </div>
+
+      <!-- Grid de funciones del Foro -->
+      <h3 class="experiencia__funciones-title reveal">Funciones en el Foro de Producción</h3>
+      <div class="icon-grid reveal">
+        <div class="icon-grid__item">
+          <div class="icon-grid__icon" style="background:rgba(30,58,95,0.08); color:var(--corp-navy);">📞</div>
+          <span class="icon-grid__label">Atención al público</span>
+        </div>
+        <div class="icon-grid__item">
+          <div class="icon-grid__icon" style="background:rgba(16,185,129,0.08); color:var(--tech-green);">📊</div>
+          <span class="icon-grid__label">Gestión de Excel</span>
+        </div>
+        <div class="icon-grid__item">
+          <div class="icon-grid__icon" style="background:rgba(59,130,246,0.08); color:var(--tech-blue);">🗄️</div>
+          <span class="icon-grid__label">Bases de datos</span>
+        </div>
+        <div class="icon-grid__item">
+          <div class="icon-grid__icon" style="background:rgba(245,158,11,0.08); color:var(--color-accent-gold-light);">
+            📦</div>
+          <span class="icon-grid__label">Inventario</span>
+        </div>
+        <div class="icon-grid__item">
+          <div class="icon-grid__icon" style="background:rgba(37,211,102,0.08); color:#25D366;">💬</div>
+          <span class="icon-grid__label">WhatsApp institucional</span>
+        </div>
+        <div class="icon-grid__item">
+          <div class="icon-grid__icon" style="background:rgba(114,47,55,0.08); color:var(--gaucho-wine);">📚</div>
+          <span class="icon-grid__label">Capacitaciones en Excel</span>
+        </div>
+      </div>
+
+      <!-- Imágenes de pasantía — Polaroid -->
+      <div class="experiencia__polaroids reveal">
+        <div class="exp-polaroid" style="--rot:-2deg">
+          <img src="proyecto/Santafe-pasantia.jpg" alt="Pasantía laboral de Leonardo Buitrago - Foto 1" loading="lazy">
+          <span>Pasantía — Polo Universitario</span>
+        </div>
+        <div class="exp-polaroid" style="--rot:3deg">
+          <img src="proyecto/Santafe-pasantia1.jpg" alt="Pasantía laboral de Leonardo Buitrago - Foto 2" loading="lazy">
+          <span>Pasantía — Foro de Producción</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       EMPEZAR DESDE CERO
+       ═══════════════════════════════════════════ -->
+  <section class="why section" id="ingenieria">
+    <div class="why__bg"></div>
+    <div class="why__particles"></div>
+    <div class="why__content">
+      <h2 class="why__title reveal"><span>Empezar</span> Desde Cero</h2>
+      <div class="why__text">
+        <p class="reveal">No terminé la secundaria siendo el mejor alumno, pero sí logré destacarme entre muchos,
+          acompañado de amigos y disfrutando más de la etapa. Aprendí que el crecimiento no es solamente académico, sino
+          también personal.</p>
+        <p class="reveal">A lo largo de mi vida hubo algo que se repitió varias veces: empezar desde cero. Cambiar de
+          lugar, adaptarme a nuevos contenidos, sentir que otros sabían más que yo. Muchas veces estuve en desventaja al
+          comienzo. Muchas veces no entendía del todo lo que estaba pasando. Pero también muchas veces logré
+          recuperarme. Desde los 9 años vengo atravesando ese mismo proceso: llegar sin saber y ponerme al nivel.</p>
+        <p class="reveal">Hoy me encuentro comenzando una nueva etapa. Sé que en matemática y física estoy por detrás de
+          varios compañeros. Sé que ingresé aprobando raspando. Y no me avergüenza decirlo. Lo asumo como parte de mi
+          historia.</p>
+        <p class="reveal">Ahora que estoy empezando la universidad quiero vivir la experiencia de todo. Siempre me gustó
+          viajar, conocer personas nuevas y enfrentar situaciones distintas. Hoy me considero una persona sociable,
+          aunque todavía tengo miedo a lo desconocido.</p>
+        <p class="reveal">Y es justamente por todo esto que elegí Ingeniería en Sistemas. La elegí porque representa un
+          desafío. Porque no es el camino más cómodo para mí. Porque sé que me exige crecer en áreas donde todavía tengo
+          debilidades. Porque quiero demostrarme, una vez más, que aunque empiece desde cero puedo avanzar y destacarme.
+        </p>
+        <p class="reveal">No elegí esta carrera porque me resulte fácil ni porque crea que soy el más inteligente. La
+          elegí porque simboliza superación personal.</p>
+        <p class="reveal">Más allá del título, lo que busco es crecer, superarme y construir mi propio camino en algo
+          tan lindo y amplio como la tecnología porque me encanta programar, resolver problemas con lógica y hacer algo
+          que muchos piensan que es difícil. Y si en el proceso logro ser amigo de muchos, o al menos que me llamen
+          compañero, sabré que no solo avancé académicamente, sino también como persona.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACTO
+       ═══════════════════════════════════════════ -->
+  <section class="contacto section" id="contacto">
+    <div class="container">
+      <h2 class="section__title reveal">Contacto</h2>
+
+      <div class="contacto__grid">
+        <div class="contacto__info reveal-left">
+          <h3>Conectemos</h3>
+          <p>Si te interesó mi historia, tienes alguna propuesta o simplemente quieres saludar, no dudes en contactarme.
+            Estoy abierto a nuevas oportunidades y conexiones.</p>
+          <div class="contacto__location">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Ubicación actual: Sucre, Bolivia
+          </div>
+        </div>
+
+        <div class="contacto__links reveal-right">
+          <!-- Email -->
+          <a href="mailto:enrique.buitrago01@gmail.com" class="social-link social-link--email" target="_blank"
+            rel="noopener noreferrer">
+            <svg class="social-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            enrique.buitrago01@gmail.com
+          </a>
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/59167608300" class="social-link social-link--whatsapp" target="_blank"
+            rel="noopener noreferrer">
+            <svg class="social-link__icon" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            +591 67608300
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/enriquebtg?igsh=MXRkd3IyZm4wcG9tdg=="
+            class="social-link social-link--instagram" target="_blank" rel="noopener noreferrer">
+            <svg class="social-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            @enriquebtg
+          </a>
+
+          <!-- GitHub (decorativo) -->
+          <span class="social-link social-link--github">
+            <svg class="social-link__icon" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+            </svg>
+            GitHub (próximamente)
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">© 2026 <span>Leonardo Enrique Buitrago Morales</span> · Sucre, Bolivia</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" aria-label="Volver arriba">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="src/js/navigation.js"></script>
+  <script src="src/js/timeline.js"></script>
+  <script src="src/js/animations.js"></script>
+</body>
+
+</html>

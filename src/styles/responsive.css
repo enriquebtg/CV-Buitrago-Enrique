@@ -1,0 +1,295 @@
+/* =============================================
+   Responsive — Media Queries
+   Breakpoints: 1024px, 768px, 480px, 320px
+   ============================================= */
+
+/* ── Tablet Landscape (≤1024px) ── */
+@media (max-width: 1024px) {
+    .english__grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .experiencia__cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto__grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .contacto__links {
+        align-items: center;
+    }
+
+    .contacto__location {
+        justify-content: center;
+    }
+
+    /* Modal: single column on tablet */
+    .modal__content {
+        grid-template-columns: 1fr;
+        padding: var(--space-2xl);
+    }
+
+    .modal__collage {
+        position: relative;
+        min-height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-md);
+        justify-content: center;
+        padding: 0;
+    }
+
+    .polaroid {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: rotate(var(--rot, 0deg));
+        max-width: 200px;
+    }
+}
+
+/* ── Tablet Portrait (≤768px) ── */
+@media (max-width: 768px) {
+
+    .container,
+    .container--wide {
+        padding: 0 var(--space-md);
+    }
+
+    .section {
+        padding: var(--space-3xl) 0;
+    }
+
+    .section__title {
+        font-size: var(--text-3xl);
+        margin-bottom: var(--space-2xl);
+    }
+
+    /* Navbar */
+    .navbar__links {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 280px;
+        height: 100vh;
+        background: rgba(15, 23, 42, 0.98);
+        backdrop-filter: blur(16px);
+        flex-direction: column;
+        padding: 80px var(--space-xl) var(--space-xl);
+        gap: var(--space-md);
+        transform: translateX(100%);
+        transition: transform var(--transition-smooth);
+        border-left: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .navbar__links.open {
+        transform: translateX(0);
+    }
+
+    .navbar__toggle {
+        display: flex;
+        z-index: calc(var(--z-navbar) + 1);
+    }
+
+    .navbar__link--active::after {
+        display: none;
+    }
+
+    /* Hero */
+    .hero__photo-wrapper {
+        width: 140px;
+        height: 140px;
+    }
+
+    .hero__ctas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero__ctas .btn {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+
+    .hero__quote {
+        font-size: var(--text-lg);
+        padding: 0 var(--space-md);
+    }
+
+    .hero__quote::before {
+        font-size: 3rem;
+    }
+
+    /* Place cards — scroll horizontally */
+    .place-card {
+        flex: 0 0 240px;
+    }
+
+    .place-card__img-wrap {
+        height: 170px;
+    }
+
+    /* Experiencia */
+    .icon-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .experiencia__images {
+        grid-template-columns: 1fr;
+    }
+
+    /* Why */
+    .why__title {
+        font-size: clamp(2rem, 7vw, 3.5rem);
+    }
+
+    .why__text p {
+        font-size: var(--text-base);
+    }
+
+    /* Modal mobile */
+    .modal__content {
+        padding: var(--space-xl) var(--space-md);
+    }
+
+    .modal__title {
+        font-size: clamp(1.5rem, 5vw, 2.5rem);
+    }
+}
+
+/* ── Mobile (≤480px) ── */
+@media (max-width: 480px) {
+    :root {
+        --text-hero: 2rem;
+    }
+
+    .section {
+        padding: var(--space-2xl) 0;
+    }
+
+    .section__title {
+        font-size: var(--text-2xl);
+    }
+
+    .hero {
+        padding-top: 50px;
+    }
+
+    .hero__photo-wrapper {
+        width: 120px;
+        height: 120px;
+    }
+
+    .hero__subtitle {
+        font-size: var(--text-base);
+    }
+
+    .hero__quote {
+        font-size: var(--text-base);
+    }
+
+    .hero__quote::before {
+        font-size: 2.5rem;
+        top: -15px;
+    }
+
+    /* Place cards */
+    .place-card {
+        flex: 0 0 200px;
+    }
+
+    .place-card__img-wrap {
+        height: 150px;
+    }
+
+    /* Experience polaroids stack */
+    .experiencia__polaroids {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .exp-polaroid {
+        max-width: 320px;
+    }
+
+    .icon-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-sm);
+    }
+
+    .icon-grid__item {
+        padding: var(--space-md);
+    }
+
+    .exp-card {
+        padding: var(--space-lg);
+    }
+
+    .contacto__info h3 {
+        font-size: var(--text-2xl);
+    }
+
+    .social-link {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .scroll-top {
+        bottom: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+    }
+
+    /* Modal */
+    .modal__close {
+        top: 12px;
+        right: 12px;
+        width: 40px;
+        height: 40px;
+        font-size: 24px;
+    }
+
+    .polaroid {
+        max-width: 160px;
+    }
+
+    .polaroid img {
+        max-height: 140px;
+    }
+}
+
+/* ── Small Mobile (≤320px) ── */
+@media (max-width: 320px) {
+
+    .container,
+    .container--wide {
+        padding: 0 var(--space-sm);
+    }
+
+    .hero__photo-wrapper {
+        width: 100px;
+        height: 100px;
+    }
+
+    .hero__name {
+        font-size: 1.75rem;
+    }
+
+    .icon-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .place-card {
+        flex: 0 0 180px;
+    }
+
+    .place-card__img-wrap {
+        height: 130px;
+    }
+}

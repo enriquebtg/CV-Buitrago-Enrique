@@ -1,0 +1,149 @@
+/* =============================================
+   Design Tokens — Leonardo Buitrago Morales
+   Semantic variables: colores, tipografía, espaciado
+   ============================================= */
+
+:root {
+  /* ── Colores Primarios ── */
+  --color-dark-primary: #0F172A;
+  --color-dark-secondary: #1A1A2E;
+  --color-dark-surface: #1E293B;
+  --color-accent-gold: #C4A027;
+  --color-accent-gold-light: #F59E0B;
+  --color-accent-gold-hover: #D4AF37;
+  --color-neutral-light: #F8FAFC;
+  --color-neutral-100: #F1F5F9;
+  --color-neutral-200: #E2E8F0;
+  --color-neutral-300: #CBD5E1;
+  --color-neutral-400: #94A3B8;
+  --color-neutral-500: #64748B;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1E293B;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+  /* ── Colores Temáticos por Sección ── */
+  /* Hero */
+  --hero-bg: linear-gradient(135deg, #0F172A 0%, #1A1A2E 50%, #16213E 100%);
+  --hero-overlay: rgba(15, 23, 42, 0.75);
+
+  /* La Quiaca / Villazón - Andina */
+  --andean-terracota: #C2703E;
+  --andean-ocre: #D4A84B;
+  --andean-brown: #6B4226;
+  --andean-bg: #FBF5EE;
+
+  /* Puerto Iguazú - Selva */
+  --jungle-green: #0D6B3F;
+  --jungle-emerald: #10B981;
+  --jungle-blue: #0EA5E9;
+  --jungle-dark: #064E3B;
+  --jungle-bg: #ECFDF5;
+
+  /* Jesús María - Gaucha */
+  --gaucho-brown: #8B5E3C;
+  --gaucho-gold: #D4A84B;
+  --gaucho-wine: #722F37;
+  --gaucho-olive: #556B2F;
+  --gaucho-bg: #FDF6EE;
+
+  /* San Justo - Pueblo */
+  --pueblo-sky: #87CEEB;
+  --pueblo-beige: #F5F0E6;
+  --pueblo-green: #7CB342;
+  --pueblo-bg: #F8FBFF;
+
+  /* Secundaria Técnica */
+  --tech-gray: #374151;
+  --tech-blue: #3B82F6;
+  --tech-green: #10B981;
+  --tech-bg: #F0F4F8;
+
+  /* Inglés */
+  --usa-blue: #002868;
+  --usa-red: #BF0A30;
+  --usa-silver: #C0C0C0;
+  --english-bg: #F0F4FF;
+
+  /* Experiencia Laboral */
+  --corp-navy: #1E3A5F;
+  --corp-gray: #6B7280;
+  --corp-gold-accent: #D4A84B;
+  --corp-bg: #F8FAFC;
+
+  /* ¿Por qué Ingeniería? */
+  --why-black: #0A0A0A;
+  --why-gold: #F59E0B;
+  --why-orange: #F97316;
+
+  /* Contacto */
+  --contact-dark: #111827;
+  --contact-accent: #C4A027;
+
+  /* ── Tipografía ── */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  --text-hero: clamp(2.5rem, 5vw, 4.5rem);
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.15;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* ── Espaciado ── */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+
+  /* ── Bordes y Sombras ── */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10);
+  --shadow-lg: 0 4px 20px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 8px 30px rgba(0, 0, 0, 0.16);
+  --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.08);
+
+  /* ── Transiciones ── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-smooth: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ── Ancho máximo ── */
+  --max-width: 1200px;
+  --max-width-narrow: 800px;
+  --max-width-wide: 1400px;
+
+  /* ── Z-index ── */
+  --z-navbar: 1000;
+  --z-modal: 1100;
+  --z-scroll-top: 900;
+}
